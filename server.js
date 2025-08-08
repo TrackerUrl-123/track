@@ -102,6 +102,7 @@ app.get('/list-urls/:userId', async (req, res) => {
     const { userId } = req.params;
     
     const models = await TrackingModel.find({
+      
       userId,
     }).sort({ 
       createdAt: -1,
